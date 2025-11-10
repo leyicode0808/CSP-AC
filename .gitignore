@@ -1,0 +1,24 @@
+# 编译产物（C++ 核心忽略）
+*.exe
+*.o
+*.so
+*.dll
+*.lib
+build/
+bin/
+obj/
+Debug/
+Release/
+# VS Code 配置文件
+.vscode/
+# 日志和临时文件
+*.log
+*.tmp
+*.swp
+# 系统冗余文件
+.DS_Store
+Thumbs.db
+# 其他无关文件
+*.zip
+*.rar
+*.7z
